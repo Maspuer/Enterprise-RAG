@@ -1,0 +1,29 @@
+services:
+  backend:
+    build:
+      context: .
+      target: backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./knowledge:/app/knowledge
+      - ./database:/app/database
+      - ./.secrets:/run/rag-secrets:ro
+      - ./backend/eval/dataset.json:/app/backend/eval/dataset.json:ro
+    env_file:
+      - .env
+    environment:
+      API_AUTH_MODE: required
+      API_AUTH_FILE: /run/rag-secrets/api-auth.json
+    # Mount operator-provisioned credentials read-only; no credentials enter the image.
+
+  frontend:
+    build:
+      context: .
+      target: frontend
+    environment:
+      API_URL: http://backend:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - backend

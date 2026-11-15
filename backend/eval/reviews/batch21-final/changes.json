@@ -1,0 +1,278 @@
+[
+  {
+    "case_index": 7,
+    "before": {
+      "question": "NFC支付怎么开通？",
+      "expected_answer": "在手表助手App中进入钱包功能，绑定支付宝或微信支付账号即可。",
+      "expected_sources": [
+        "FAQ.pdf"
+      ],
+      "keywords": [
+        "NFC",
+        "支付宝",
+        "微信支付"
+      ]
+    },
+    "after": {
+      "question": "NFC支付怎么开通？",
+      "expected_answer": "按SmartWatch X1的FAQ，NFC支付可在「手表助手」App的「钱包」中按提示绑定支付宝或微信支付账号。此说明仅限该型号资料。",
+      "expected_sources": [
+        "FAQ.pdf"
+      ],
+      "keywords": [
+        "NFC",
+        "支付宝",
+        "微信支付"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true
+    }
+  },
+  {
+    "case_index": 10,
+    "before": {
+      "question": "如何更换表带？",
+      "expected_answer": "表带采用快拆设计，拨动表带背面的卡扣即可拆卸，请使用官方适配的 22mm 标准表带。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "配件与表带指南.pdf"
+      ],
+      "keywords": [
+        "快拆",
+        "卡扣",
+        "22mm"
+      ]
+    },
+    "after": {
+      "question": "如何更换表带？",
+      "expected_answer": "SmartWatch X1使用22mm标准快拆表带。翻转手表，找到背面快拆卡扣，向内拨动并向外抽出表带；新表带对准接口推入至听到「咔嗒」声，再轻拉确认牢固。请使用官方适配的22mm标准表带。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "配件与表带指南.pdf"
+      ],
+      "keywords": [
+        "快拆",
+        "卡扣",
+        "22mm"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "配件与表带指南.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 12,
+    "before": {
+      "question": "手表能独立打电话吗？",
+      "expected_answer": "手表需要通过蓝牙连接手机才能接打电话，当手机在蓝牙范围内时可直接在手表上接听或拨打电话。",
+      "expected_sources": [
+        "FAQ.pdf"
+      ],
+      "keywords": [
+        "蓝牙",
+        "连接",
+        "手机"
+      ]
+    },
+    "after": {
+      "question": "手表能独立打电话吗？",
+      "expected_answer": "按SmartWatch X1的FAQ，不能脱离手机独立接打电话，需要蓝牙连接手机，并且手机处于蓝牙范围内；此时可在手表上接听或拨打电话。",
+      "expected_sources": [
+        "FAQ.pdf"
+      ],
+      "keywords": [
+        "蓝牙",
+        "连接",
+        "手机"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true
+    }
+  },
+  {
+    "case_index": 13,
+    "before": {
+      "question": "寄修手表要注意什么？",
+      "expected_answer": "使用原装包装盒或缓冲材料保护，附上维修单，仅寄送手表主体，建议使用顺丰快递并购买保价服务。",
+      "expected_sources": [
+        "维修手册.pdf"
+      ],
+      "keywords": [
+        "包装",
+        "维修单",
+        "顺丰"
+      ]
+    },
+    "after": {
+      "question": "寄修手表要注意什么？",
+      "expected_answer": "SmartWatch X1寄修资料要求使用原装包装盒或足够缓冲材料，随表附上维修单（官网下载打印），注明故障描述和联系方式；只寄手表主体，不附带表带、充电器。资料建议顺丰及保价，这不是强制条件。资料中的地址和电话为占位信息，不能直接用于寄送，应通过已知官方渠道确认实际寄修信息。",
+      "expected_sources": [
+        "维修手册.pdf"
+      ],
+      "keywords": [
+        "包装",
+        "维修单",
+        "顺丰"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true
+    }
+  },
+  {
+    "case_index": 16,
+    "before": {
+      "question": "手表的运动模式有哪些？",
+      "expected_answer": "内置 100+ 运动模式，包括跑步、骑行、游泳、登山、瑜伽等。",
+      "expected_sources": [
+        "产品说明书.pdf",
+        "用户使用手册.pdf"
+      ],
+      "keywords": [
+        "运动模式",
+        "跑步",
+        "游泳"
+      ]
+    },
+    "after": {
+      "question": "手表的运动模式有哪些？",
+      "expected_answer": "SmartWatch X1资料列出100+运动模式，包括跑步、骑行、游泳、登山；用户手册另列瑜伽，并支持在App创建自定义运动类型。",
+      "expected_sources": [
+        "产品说明书.pdf",
+        "用户使用手册.pdf"
+      ],
+      "keywords": [
+        "运动模式",
+        "跑步",
+        "游泳"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "产品说明书.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "用户使用手册.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 17,
+    "before": {
+      "question": "手表充电要多久？",
+      "expected_answer": "充电时间约 2 小时，建议电量低于 20% 时充电。",
+      "expected_sources": [
+        "用户使用手册.pdf",
+        "产品说明书.pdf"
+      ],
+      "keywords": [
+        "2小时",
+        "充电",
+        "20%"
+      ]
+    },
+    "after": {
+      "question": "手表充电要多久？",
+      "expected_answer": "SmartWatch X1资料标称从0%充至100%约2小时；使用原装充电底座并对齐触点。资料建议电量低于20%时充电，避免完全放电；此为资料口径，不保证每次实际充电时间。",
+      "expected_sources": [
+        "用户使用手册.pdf",
+        "产品说明书.pdf"
+      ],
+      "keywords": [
+        "2小时",
+        "充电",
+        "20%"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "用户使用手册.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "产品说明书.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 20,
+    "before": {
+      "question": "官方表带有哪些款式？",
+      "expected_answer": "硅胶运动表带99元、不锈钢金属表带199元、真皮商务表带169元、尼龙编织表带79元、米兰尼斯表带149元。",
+      "expected_sources": [
+        "配件与表带指南.pdf"
+      ],
+      "keywords": [
+        "硅胶",
+        "金属",
+        "真皮",
+        "尼龙"
+      ]
+    },
+    "after": {
+      "question": "官方表带有哪些款式？",
+      "expected_answer": "SmartWatch X1配件指南列有硅胶运动、不锈钢金属、真皮商务、尼龙编织和米兰尼斯mesh五类官方表带。这里仅回答款式，未询问价格，不展开价目表；资料不证明当前库存。",
+      "expected_sources": [
+        "配件与表带指南.pdf"
+      ],
+      "keywords": [
+        "硅胶",
+        "金属",
+        "真皮",
+        "尼龙"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true
+    }
+  },
+  {
+    "case_index": 23,
+    "before": {
+      "question": "省电模式下能用多久？",
+      "expected_answer": "开启省电模式后仅保留时间显示和计步，续航可达 30 天。",
+      "expected_sources": [
+        "用户使用手册.pdf"
+      ],
+      "keywords": [
+        "省电模式",
+        "30天",
+        "计步"
+      ]
+    },
+    "after": {
+      "question": "省电模式下能用多久？",
+      "expected_answer": "SmartWatch X1用户手册说明，开启「省电模式」后仅保留时间显示和计步，续航可达30天；这与正常功能全开的续航口径不同。",
+      "expected_sources": [
+        "用户使用手册.pdf"
+      ],
+      "keywords": [
+        "省电模式",
+        "30天",
+        "计步"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true
+    }
+  }
+]

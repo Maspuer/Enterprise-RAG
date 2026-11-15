@@ -1,0 +1,28 @@
+# Default deny: only source and dependency manifests may enter the build context.
+**
+!Dockerfile
+!requirements.txt
+!requirements.frontend.txt
+!requirements.lock.txt
+!requirements.frontend.lock.txt
+!backend/
+!backend/**/
+!backend/**/*.py
+!frontend/
+!frontend/*.py
+# Defense in depth for future allow-list edits.
+.env
+.env.*
+**/.env
+**/.env.*
+.secrets/**
+.tmp/**
+knowledge/**
+database/**
+logs/**
+backend/eval/reports/**
+backend/eval/reviews/**
+**/__pycache__/**
+**/*.pyc
+**/*.pem
+**/*.key

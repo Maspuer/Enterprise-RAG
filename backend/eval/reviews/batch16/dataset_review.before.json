@@ -1,0 +1,213 @@
+{
+  "review_schema_version": 1,
+  "dataset_sha256": "20851cf5c26436cd2469610c6583f8bdd861b0156fdbdc9f4c09e3284efe74b4",
+  "sources": [
+    {
+      "filename": "售后政策.pdf",
+      "sha256": "65f65fd32168d758a5519e1a99c8481e4c1d9fb6a28ccb017c99caf675c5ae86"
+    },
+    {
+      "filename": "维修手册.pdf",
+      "sha256": "de297dfde8f9b057ae9750c5e5d70c73fcf04463356b54723b19437d69b60e96"
+    },
+    {
+      "filename": "FAQ.pdf",
+      "sha256": "8189caa8b28c8850fdece0c54204c2af438eb3f0427762ea95dad078a795f970"
+    },
+    {
+      "filename": "产品说明书.pdf",
+      "sha256": "e94d9fa498946f740995f49cba983d6fcae1d108be03b9b83c5bf1dafe41e0f4"
+    }
+  ],
+  "turns": [
+    {
+      "case_index": 0,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "已修正遗漏保修期条件的问题；维修手册将进水列在人为损坏示例中，售后政策要求检测后区分原因，需业务统一适用口径。此处不能标为业务批准。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "进水设备需要检测，若为非人为因素可免费维修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "自购买之日起，非人为损坏享受 1 年免费保修。"
+        }
+      ]
+    },
+    {
+      "case_index": 1,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "免费保修排除项与原文一致；仅核对文本依据，未验证真实模型回答。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "人为拆机、私自维修不提供免费保修。"
+        }
+      ]
+    },
+    {
+      "case_index": 2,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "保外费用包含配件与人工；引用维修手册的价目表说明，不将某个部件价格推广为所有维修总价。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "保修期外维修需收取配件及人工费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期外维修需收取配件费及人工费，具体费用见下方价目表。"
+        }
+      ]
+    },
+    {
+      "case_index": 3,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "问题限定 SmartWatch X1，避免将手表政策推广到手机、耳机等产品；一年期限与购买日起算来自总则。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "非人为损坏提供一年保修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "自购买之日起，非人为损坏享受 1 年免费保修。"
+        }
+      ]
+    },
+    {
+      "case_index": 4,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "旧答案把保内换屏等同免费，现补充非人为条件、型号及运费边界；总则与价目表免费简写有歧义，未按保外价格推断保内人为损坏价格。关键词命中不能证明限定条件正确。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ]
+    },
+    {
+      "case_index": 41,
+      "turn_index": 0,
+      "status": "behavior_only",
+      "notes": "问候路由为项目行为预期，无需业务 PDF；classic 可能仍检索，作为对照差异记录，不修改标签以迁就模式。",
+      "references": []
+    },
+    {
+      "case_index": 42,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "明确已过保及型号，跨维修手册第 1 页价格、第 2 页运费脚注核对。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ]
+    },
+    {
+      "case_index": 43,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "跨文档综合问题：不能仅凭半年推定免费，也不能将屏幕不亮当成确定换屏诊断。保留进水原因判定的业务歧义；不限定 answered/追问状态，允许继续确认关键条件。 第10批新增三组必需来源，分别对应检测/保修政策、维修收费总则与价目表、屏幕不亮的其他可能原因；仅检查文档身份覆盖，业务歧义状态不变。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "进水设备需要检测，若为非人为因素可免费维修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 2,
+          "quote": "屏幕不亮：可能是抬腕亮屏功能关闭，请在设置中开启。"
+        }
+      ]
+    },
+    {
+      "case_index": 44,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "多轮首轮建立明确型号；典型续航与功能影响只按资料说明。 第10批新增续航来源替代组：FAQ与产品说明书均说明典型使用14天，两者任一可提供该参数；不要求二者同时命中。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "典型使用场景下续航约 14 天。"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "开启连续心率监测、GPS 运动记录等功能会缩短续航"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 1,
+          "quote": "电池：410mAh，典型使用 14 天"
+        }
+      ]
+    },
+    {
+      "case_index": 44,
+      "turn_index": 1,
+      "status": "source_checked",
+      "notes": "多轮续接应沿用 SmartWatch X1；本轮价格与来回运费均有来源，不要求固定改写措辞。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ]
+    }
+  ]
+}

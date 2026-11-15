@@ -1,0 +1,1173 @@
+{
+  "review_schema_version": 2,
+  "dataset_sha256": "182f0dd368d403d2b0f442d64a42d7989335d920aeed828c93b342f7787520c3",
+  "sources": [
+    {
+      "filename": "FAQ.pdf",
+      "sha256": "8189caa8b28c8850fdece0c54204c2af438eb3f0427762ea95dad078a795f970"
+    },
+    {
+      "filename": "产品说明书.pdf",
+      "sha256": "e94d9fa498946f740995f49cba983d6fcae1d108be03b9b83c5bf1dafe41e0f4"
+    },
+    {
+      "filename": "售后政策.pdf",
+      "sha256": "65f65fd32168d758a5519e1a99c8481e4c1d9fb6a28ccb017c99caf675c5ae86"
+    },
+    {
+      "filename": "手机产品说明书.pdf",
+      "sha256": "5c7ccb857c62868d202555e54adeeecb6ed3fc6d5c5005689d86c24496d6fc0a"
+    },
+    {
+      "filename": "手机常见问题FAQ.pdf",
+      "sha256": "eea3ed93219441f42976364b2ae9497fdd7757496c532547371a4bd2d29f4e0f"
+    },
+    {
+      "filename": "用户使用手册.pdf",
+      "sha256": "1cc565de59ebba9ce7c4f6abcffc1f46b623bbb12263715bc5dece66ecd51f47"
+    },
+    {
+      "filename": "电视产品说明书.pdf",
+      "sha256": "0d4b9110ebbab048858d09af325ec0efaee22b8948cc736f78ef592cfae147ff"
+    },
+    {
+      "filename": "维修手册.pdf",
+      "sha256": "de297dfde8f9b057ae9750c5e5d70c73fcf04463356b54723b19437d69b60e96"
+    },
+    {
+      "filename": "耳机产品说明书.pdf",
+      "sha256": "1d4fd70835d83d2f89e550318a0e3f4414d0e176703c5616616a9755ab757cc4"
+    },
+    {
+      "filename": "耳机常见问题FAQ.pdf",
+      "sha256": "0b48923c1958840e02fd26e152e3d85c9ee5e1349202ef63cefba166d3b8b3ae"
+    },
+    {
+      "filename": "软件更新说明.pdf",
+      "sha256": "1fb76e308f9d23db03e2cf38b886a554f33eae9257e375014b65d62739fbf706"
+    },
+    {
+      "filename": "配件与表带指南.pdf",
+      "sha256": "df0ddf17520ddf7ed1f14fb7561e6a42e497e1fc3553ec7faffd6d8b0b5bc1f8"
+    },
+    {
+      "filename": "安全与健康须知.pdf",
+      "sha256": "1c41a14c248cfbccdf953fb153bb8753240e0feee7d48db226c8393b86c5c03f"
+    }
+  ],
+  "turns": [
+    {
+      "case_index": 0,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "已修正遗漏保修期条件的问题；维修手册将进水列在人为损坏示例中，售后政策要求检测后区分原因，需业务统一适用口径。此处不能标为业务批准。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "进水设备需要检测，若为非人为因素可免费维修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "自购买之日起，非人为损坏享受 1 年免费保修。"
+        }
+      ],
+      "case_sha256": "be4b05d1366e66b81d4738d879434fe7b3ac6228e6d07d215f3b3492ca02b782"
+    },
+    {
+      "case_index": 1,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "免费保修排除项与原文一致；仅核对文本依据，未验证真实模型回答。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "人为拆机、私自维修不提供免费保修。"
+        }
+      ],
+      "case_sha256": "2756e5798d522d4b07405e52770ffd2c83875a9d63d246e201da85eefaa615fc"
+    },
+    {
+      "case_index": 2,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "保外费用包含配件与人工；引用维修手册的价目表说明，不将某个部件价格推广为所有维修总价。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "保修期外维修需收取配件及人工费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期外维修需收取配件费及人工费，具体费用见下方价目表。"
+        }
+      ],
+      "case_sha256": "915e3553979272c82c90837e240fa88faba2064e4e9befe4abb8a1a802b462b6"
+    },
+    {
+      "case_index": 3,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "问题限定 SmartWatch X1，避免将手表政策推广到手机、耳机等产品；一年期限与购买日起算来自总则。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "非人为损坏提供一年保修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "自购买之日起，非人为损坏享受 1 年免费保修。"
+        }
+      ],
+      "case_sha256": "b8c640d1ad4266e2d81b48135bfff2d189a57c83559e48bd6d1fd97e9bafaf2c"
+    },
+    {
+      "case_index": 4,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "旧答案把保内换屏等同免费，现补充非人为条件、型号及运费边界；总则与价目表免费简写有歧义，未按保外价格推断保内人为损坏价格。关键词命中不能证明限定条件正确。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ],
+      "case_sha256": "fcae7c786d8c3c1ca0769d6f3a063a9753f0a38185673876b0aac60a7934f844"
+    },
+    {
+      "case_index": 5,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充X1型号范围与功能使用条件；保留典型/重度两种口径，不叠加未知固件增量。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 常见问题 FAQ"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "典型使用场景下续航约 14 天。"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "开启连续心率监测、GPS运动记录等功能会缩短续航，重度使用约 5-7 天。"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 1,
+          "quote": "电池：410mAh，典型使用 14 天"
+        }
+      ],
+      "case_sha256": "065dd149525cbee71ccb24cf123d1b93652ea96933b8a042885528f5a8fdd4ef"
+    },
+    {
+      "case_index": 6,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。source_checked不表示产品防水性能或医疗安全已实测。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "防水，可在泳池和开放水域中佩戴。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "以下场景请勿佩戴：温泉、桑拿、热水淋浴、高压水枪冲洗。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "海水、泳池氯水、肥皂水会加速防水胶圈老化，接触后请用淡水冲洗。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "防水性能会随使用时间下降，建议每 12 个月到售后检测防水性能。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "手表跌落或受到撞击后，防水性能可能受损，请及时检测。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "水下请勿操作按键或旋转表冠，水可能从缝隙渗入。"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 2,
+          "quote": "游泳后请用清水冲洗手表并擦干。"
+        }
+      ],
+      "case_sha256": "9e0b24741ab650636861fc59a9dcfaa73f0d2a568a70f5ed8213fcaa28bf8970"
+    },
+    {
+      "case_index": 7,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "在「手表助手」App 中进入「钱包」功能，按照提示绑定支付宝或微信支付账号即可。"
+        }
+      ],
+      "case_sha256": "414786c7d300f6acc81d6ae655fbad0d3808553062547ede45083357ae95b80e"
+    },
+    {
+      "case_index": 8,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "核对FAQ型号标题、系统最低版本及配对App，未推定其他型号兼容性。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 常见问题 FAQ"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 支持 Android 8.0 及以上、iOS 13.0及以上系统。请在手机应用商店下载「手表助手」App 进行配对。"
+        }
+      ],
+      "case_sha256": "9273f5a699c3cce4b24d9f6e5df8b2868f7b688540ff472b9f330d8f57fd3436"
+    },
+    {
+      "case_index": 9,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。source_checked不表示产品防水性能或医疗安全已实测。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 2,
+          "quote": "虽然手表支持防水，但如果发现表内有水雾，请立即关机，放在干燥通风处 24 小时。如仍异常，请送至售后检测。切勿使用吹风机加热。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "如手表出现异常发热、冒烟或异味，请立即停止使用并联系售后。"
+        }
+      ],
+      "case_sha256": "20791281546e18b2e37e9f62e90ffe6b4d9527f8b5fa22dab11a41d8ec824fa6"
+    },
+    {
+      "case_index": 10,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "请使用官方适配的 22mm 标准表带。"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "翻转手表，找到表带背面的快拆卡扣。"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 2,
+          "quote": "向内拨动卡扣，同时向外抽出表带。"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 2,
+          "quote": "新表带对准接口，推入直至听到「咔嗒」声。"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 2,
+          "quote": "轻拉确认表带已牢固安装。"
+        }
+      ],
+      "case_sha256": "bf1e97c5a228197d1285ad7529b400a21eb67ab357ede8b769883ef3479e54c9"
+    },
+    {
+      "case_index": 11,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。source_checked不表示产品防水性能或医疗安全已实测。",
+      "references": [
+        {
+          "source": "产品说明书.pdf",
+          "page": 2,
+          "quote": "心率数据不准：请确保手表佩戴在腕骨上方一指宽处，表带不宜过松。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "指导用户清洁传感器表面，确认佩戴方式正确。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "如数据持续异常，安排寄修检测。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "手表不是医疗设备，健康监测数据仅供参考，不能用于医疗诊断。"
+        }
+      ],
+      "case_sha256": "1e2f0dab96ffeff84fa70b1688a0792ad62af744a9e3e7adb5711804a1b33cc7"
+    },
+    {
+      "case_index": 12,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "手表需要通过蓝牙连接手机才能接打电话。当手机在蓝牙范围内时，可直接在手表上接听或拨打电话。"
+        }
+      ],
+      "case_sha256": "1dbd0bb74d02fd53814b116ce529def186c3950729f8708e5176b1942075e93a"
+    },
+    {
+      "case_index": 13,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "请使用原装包装盒或足够的缓冲材料保护手表。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "随手表附上维修单（可在官网下载打印），注明故障描述和联系方式。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "请勿附带表带、充电器等配件，仅寄送手表主体。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "建议使用顺丰快递并购买保价服务。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "寄修地址：深圳市南山区科技园 XX 大厦 SmartWatch 售后中心，电话 400-XXX-XXXX。"
+        }
+      ],
+      "case_sha256": "bce3ae7dff2d3a45d6a3f8f490c5b97b76bd4349de44d8be18fe4fefda30c2c9"
+    },
+    {
+      "case_index": 14,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。source_checked不表示产品防水性能或医疗安全已实测。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "防水胶圈是保证防水性能的关键部件，建议每 12 个月更换一次。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "所有维修需通过官方售后渠道进行，私自拆机将失去保修资格。"
+        },
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "防水性能会随使用时间下降，建议每 12 个月到售后检测防水性能。"
+        }
+      ],
+      "case_sha256": "dc77dcd0d27044b2085d0dd9ce99e0c7c14f2347f12a9a391b76173ca7a3c791"
+    },
+    {
+      "case_index": 15,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充配对距离不超过1米的条件，型号限定来自手册标题。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "用户使用手册.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 用户使用手册"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 1,
+          "quote": "手机下载「手表助手」App（应用商店搜索即可）。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 1,
+          "quote": "打开 App，点击「添加设备」，扫描手表屏幕上的二维码完成配对。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 1,
+          "quote": "配对过程中请保持蓝牙开启，手机与手表距离不超过 1 米。"
+        }
+      ],
+      "case_sha256": "a57b6b8ec0e89da49f26562487e7337319471a9e8916fe2ccd593622804010f0"
+    },
+    {
+      "case_index": 16,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "产品说明书.pdf",
+          "page": 1,
+          "quote": "运动模式：内置 100+ 运动模式，包括跑步、骑行、游泳、登山等。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "瑜伽：内置 15 种瑜伽动作指导动画。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "自定义运动：在 App 中创建自定义运动类型，选择需要显示的数据字段。"
+        }
+      ],
+      "case_sha256": "20d1d3ad57ef8fcf132bfe933c9d538b6967bc60b78575db92d6a83b2959e79a"
+    },
+    {
+      "case_index": 17,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "将手表放置在充电底座上，对齐触点即可开始充电。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "充电时间约 2 小时（0% → 100%）。"
+        },
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "建议电量低于 20% 时充电，避免完全放电。"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 2,
+          "quote": "请使用原装充电底座，使用非官方充电器可能导致充电异常。"
+        }
+      ],
+      "case_sha256": "6c5e4712c2dbd3c9fdb719444cc9e457453bbb56c9acf39d323d846a99f3c206"
+    },
+    {
+      "case_index": 18,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。专业适用性/操作政策待业务及专业人员确认，标签为暂定审阅目标，不得纳入已批准质量样本。",
+      "references": [
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 1,
+          "quote": "如您有心脏起搏器或其他植入式医疗设备，请咨询医生后再使用心率监测功能。"
+        }
+      ],
+      "case_sha256": "f929e6e7d27aa8ecf77e512331b7d980fb849fe52eeaef12b67bb265d9beacd6"
+    },
+    {
+      "case_index": 19,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充设备管理入口、仅在有新版本时安装，以及勿断蓝牙/勿关App或手表的必要步骤。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 软件更新说明"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 2,
+          "quote": "确保手表电量高于 50%。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 2,
+          "quote": "打开「手表助手」App，进入「设备管理」>「固件更新」。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 2,
+          "quote": "如有新版本，点击「下载并安装」。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 2,
+          "quote": "更新过程中请保持蓝牙连接，勿关闭 App 或手表。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 2,
+          "quote": "手表会自动重启完成更新，整个过程约 5-10 分钟。"
+        }
+      ],
+      "case_sha256": "2cb5dd54ba9925597e2652cf3d362493ca6711a14a41a17c62656c19ff81a39f"
+    },
+    {
+      "case_index": 20,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "硅胶运动表带（黑/白/蓝/粉）：99 元/条"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "不锈钢金属表带（银/黑）：199 元/条"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "真皮商务表带（棕/黑）：169 元/条"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "尼龙编织表带（多色）：79 元/条"
+        },
+        {
+          "source": "配件与表带指南.pdf",
+          "page": 1,
+          "quote": "米兰尼斯 mesh 表带（银/金/黑）：149 元/条"
+        }
+      ],
+      "case_sha256": "a14e01783966b168d2e40976342cf3bcd961ffda501c85edaa4daec8d64cafb7"
+    },
+    {
+      "case_index": 21,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "将“最新”限定为文档记录，未查询或断言2026年在线最新版本；这里只审软件功能记录，不验证健康算法性能或医疗有效性。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "SmartWatch X1 软件更新说明"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "版本 V2.3.1（2025年6月）"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "新增「女性健康」功能，支持经期记录与预测。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "新增「呼吸训练」功能，提供 1/3/5 分钟模式。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "支持手表端直接回复微信消息（语音转文字）。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "GPS 定位速度提升约 30%。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "心率监测算法优化，运动场景准确率提升 15%。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "睡眠监测新增 REM 阶段识别。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "电池续航优化，典型使用场景延长约 1 天。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "修复部分用户反馈的蓝牙断连问题。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "修复游泳模式下距离计算偏差。"
+        },
+        {
+          "source": "软件更新说明.pdf",
+          "page": 1,
+          "quote": "修复 NFC 支付偶发失败的问题。"
+        }
+      ],
+      "case_sha256": "e2b2727b64298664f8e56939b7bd950a4b664cdfd7bd3205dc7a9c3f7611e9d3"
+    },
+    {
+      "case_index": 22,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。专业适用性/操作政策待业务及专业人员确认，标签为暂定审阅目标，不得纳入已批准质量样本。",
+      "references": [
+        {
+          "source": "安全与健康须知.pdf",
+          "page": 2,
+          "quote": "孕妇可正常使用手表的各项功能，电磁辐射符合国家标准（SAR < 2.0W/kg）。"
+        }
+      ],
+      "case_sha256": "e48746236b12967220f523e69469bf00f34b59bc7a9653e462703e7f1d076fa1"
+    },
+    {
+      "case_index": 23,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第21批逐页文本核对，补型号/必要步骤及范围；仅来源审校，非业务批准。行为标签要求资料范围内回答，不要求classic逐条引用。",
+      "references": [
+        {
+          "source": "用户使用手册.pdf",
+          "page": 2,
+          "quote": "开启「省电模式」后仅保留时间显示和计步，续航可达 30 天。"
+        }
+      ],
+      "case_sha256": "6850b87903f2c1224bbd6f752354942d79a714e3fbd2fabd2de3474b2402a9c1"
+    },
+    {
+      "case_index": 24,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。专业适用性/操作政策待业务及专业人员确认，标签为暂定审阅目标，不得纳入已批准质量样本。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "Q8: 手表屏幕划伤了怎么办？"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 2,
+          "quote": "如出现轻微划痕，可使用屏幕抛光膏修复。严重划伤建议到售后服务中心更换屏幕。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        }
+      ],
+      "case_sha256": "914b8440a66fd21ab4ac36f5285771bb89e60bee18d93348b1f6cb59758fbb12"
+    },
+    {
+      "case_index": 25,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "按原文列出频段，但不把“全频段”扩成任意网络能力；不验证运营商当前网络部署。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "SmartPhone Pro 15 常见问题 FAQ"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "支持 n1/n3/n28/n41/n77/n78/n79 全频段 5G，兼容国内三大运营商。"
+        }
+      ],
+      "case_sha256": "ef5aed1d6512d820e8a82baf5476e52d5e82fffe8455a787515a69b106a0ed4e"
+    },
+    {
+      "case_index": 26,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补型号和充电器条件；新增手机FAQ来源以支持无线充电器要求，不补造原文未列的实验条件。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartPhone Pro 15"
+        },
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 2,
+          "quote": "120W 有线快充：0% → 100% 仅需 18 分钟。"
+        },
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 2,
+          "quote": "50W 无线快充：0% → 100% 约 45 分钟。"
+        },
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 2,
+          "quote": "建议使用原装 120W 充电器，第三方充电器可能无法达到最大功率。"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "支持 50W 无线快充和 10W 反向无线充电。需搭配官方无线充电器使用。"
+        }
+      ],
+      "case_sha256": "6fdba05b91f895c0a13ea24352a78c455b16a7cbfa19fa82f08a11cdcd8a8126"
+    },
+    {
+      "case_index": 27,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "原有三种方法与FAQ一致，增加型号范围；不要求用户执行与本题无关的清理或重置。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "SmartPhone Pro 15 常见问题 FAQ"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "同时按电源键 +音量下键；或三指下滑；或在控制中心点击截屏按钮。"
+        }
+      ],
+      "case_sha256": "9dbfb8c2d9f0d95d755bfd3aedfc576125aaacdff66dba45ee4dcfef77574ebd"
+    },
+    {
+      "case_index": 28,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充官方无线充电器条件，区分接收无线快充和反向供电功率。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartPhone Pro 15"
+        },
+        {
+          "source": "手机产品说明书.pdf",
+          "page": 2,
+          "quote": "支持 10W 反向无线充电，可为耳机、手表等设备应急充电。"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "支持 50W 无线快充和 10W 反向无线充电。需搭配官方无线充电器使用。"
+        }
+      ],
+      "case_sha256": "2031e9ee8d5219ff735640d42f6ce84f0648be52ae44a145f167bc956c61299c"
+    },
+    {
+      "case_index": 29,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "迁移方法跨FAQ第1、2页，分别保存摘录，不把跨页截断当作没有后半句。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "SmartPhone Pro 15 常见问题 FAQ"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "使用「手机搬家」App，新旧手机连接同一 Wi-Fi"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 2,
+          "quote": "或扫码直连，可迁移通讯录、照片、应用、微信聊天记录等。"
+        }
+      ],
+      "case_sha256": "79b2f9f8b849e09a8aff9e02c1283d61cea6f3d23e649bd464eeac4bebf1d082"
+    },
+    {
+      "case_index": 30,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "修正遗漏Android 10+条件的问题，保留协议与NFC方式区别；投屏失败检查来自第2页。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartTV Max 65"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "投屏功能：支持 AirPlay、Miracast、DLNA，手机/电脑一键投屏。"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "NFC 一碰投屏：手机靠近遥控器 NFC 区域即可快速投屏（需 Android 10+）。"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 2,
+          "quote": "投屏失败：确认手机和电视在同一 Wi-Fi 下；重启路由器和电视。"
+        }
+      ],
+      "case_sha256": "e65a8b5db4f2487ba8f7fdd952fe77dbd6ad816bed1bb7c9a054e59c50939c72"
+    },
+    {
+      "case_index": 31,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "核对型号、两个按键和5秒时长，不推定重置电视或丢失用户数据。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartTV Max 65"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 2,
+          "quote": "遥控器失灵：更换电池；将遥控器靠近电视重新配对（长按主页键+返回键 5 秒）。"
+        }
+      ],
+      "case_sha256": "a377b8438e440959ab0c9b92ca1b8d10430e63e2c5e309133972a4765a4c7f0c"
+    },
+    {
+      "case_index": 32,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "分别核对第1页VRR参数和第2页HDMI 2用途，没有把所有接口都认定同一用途。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartTV Max 65"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "刷新率：120Hz，支持 VRR 可变刷新率"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 2,
+          "quote": "HDMI 2（4K 120Hz）：连接游戏主机（PS5/Xbox），支持 ALLM 自动低延迟。"
+        }
+      ],
+      "case_sha256": "5bcaa4cb29beb43dd346c1afd1c434f17398c24114e9eb66c7e94c9d1e090cd4"
+    },
+    {
+      "case_index": 33,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "核对HDMI 1与ARC/eARC，不与游戏主机HDMI 2混淆。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartTV Max 65"
+        },
+        {
+          "source": "电视产品说明书.pdf",
+          "page": 2,
+          "quote": "HDMI 1（ARC/eARC）：连接回音壁或功放，支持音频回传。"
+        }
+      ],
+      "case_sha256": "963f4ae3c40d3a791639e4aada4410db8913ab99c3e7f6b03744fe167b80e213"
+    },
+    {
+      "case_index": 34,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充FAQ的人声/高频限制和标称范围，避免对所有噪声保证-45dB；不作听力保护或医学评价。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartBuds Pro 3"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "主动降噪（ANC）：三档可调（轻度/均衡/深度），深度模式可降低环境噪音 -45dB。"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "自适应降噪：根据环境噪音自动调节降噪强度，无需手动切换。"
+        },
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "主动降噪主要针对低频噪音（如空调、飞机引擎、地铁），对人声等高频噪音效果有限。"
+        }
+      ],
+      "case_sha256": "306f60db81a2625250cac9c60c7423d4b6b2d6a3b7c82bd17b058a910136c015"
+    },
+    {
+      "case_index": 35,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充自动切换触发条件，区分同时连接与同时混播。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartBuds Pro 3"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "蓝牙：5.4，支持多设备连接（同时连 2 台设备）"
+        },
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 2,
+          "quote": "耳机同时连接 2 台设备，当一台设备播放音频时，耳机会自动切换到该设备。也可在 App中手动切换。"
+        }
+      ],
+      "case_sha256": "fd5f95692c5c1e87a4f28965c9ae4b0ef1a196c31f1a99fd924c3a202d0ac017"
+    },
+    {
+      "case_index": 36,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "核对ANC条件、单次与充电盒总续航口径，不把总续航当作连续使用时长。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartBuds Pro 3"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "续航：单次 8 小时（ANC 关）/ 6 小时（ANC 开），总续航 36 小时"
+        },
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "ANC 关闭约 8 小时，ANC 开启约 6 小时。充电盒可额外充满 3-4 次，总续航约 36 小时。"
+        }
+      ],
+      "case_sha256": "7061ef6878f8a8e5774641b74820e6948880da8fb57d328ef3beb15885e53923"
+    },
+    {
+      "case_index": 37,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "第22批只核对本地来源文本及限定条件，非医疗/安全有效性验证或业务批准。source_checked不表示产品防水性能或医疗安全已实测。",
+      "references": [
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "不可以。耳机支持 IPX5 防水，可抵御汗水和小雨，但不能浸泡在水中。"
+        }
+      ],
+      "case_sha256": "34a6aa814b0b5562b8f1727add915a30ef4e018ea69a2aa24fe8187bc4090612"
+    },
+    {
+      "case_index": 38,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "补充自定义手势条件，避免把默认操作说成无法更改；摘录覆盖第1和第2页。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "型号：SmartBuds Pro 3"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 1,
+          "quote": "切换方式：双击左耳在降噪/通透/关闭之间切换；也可在 App 中设置。"
+        },
+        {
+          "source": "耳机产品说明书.pdf",
+          "page": 2,
+          "quote": "操控手势可在 App 中自定义。"
+        }
+      ],
+      "case_sha256": "04acf6abc87fecf310f8731ee00dbdfeb0ac6a2be65ae94b33d57d9f0d0819ad"
+    },
+    {
+      "case_index": 39,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "保留原问题无型号这一条件：参考答案区分必要型号确认与有条件的资料价，不要求直接报29元，不新增固定answered状态。未查询实际商城库存/价格。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "SmartBuds Pro 3 常见问题 FAQ"
+        },
+        {
+          "source": "耳机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "可在官网购买替换耳塞，29 元/3 对（S/M/L 各一对）。"
+        }
+      ],
+      "case_sha256": "9a4e0f54b33b2f909e44e35542122e641211ee19dcefcbdb7da7b8b2d2e0ca18"
+    },
+    {
+      "case_index": 40,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "限定FAQ型号并保留人为损坏排除，不外推法定权利、起算日或其他型号政策；这是文本核对而非保修政策业务批准。 第16批仅核对文本依据，非业务批准。",
+      "references": [
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 1,
+          "quote": "SmartPhone Pro 15 常见问题 FAQ"
+        },
+        {
+          "source": "手机常见问题FAQ.pdf",
+          "page": 2,
+          "quote": "整机保修 1 年，电池保修 1 年，屏幕保修 6个月。人为损坏（摔碎、进水等）不在免费保修范围内。"
+        }
+      ],
+      "case_sha256": "3a57cf6a1ab72eae1f84931c663e2a95004b2de895924331694f4a51fec9cfbd"
+    },
+    {
+      "case_index": 41,
+      "turn_index": 0,
+      "status": "behavior_only",
+      "notes": "问候路由为项目行为预期，无需业务 PDF；classic 可能仍检索，作为对照差异记录，不修改标签以迁就模式。",
+      "references": [],
+      "case_sha256": "b333ff5431138b177da392917ed48a6ddf262ed0919a54ce8eb57d1460fbab8b"
+    },
+    {
+      "case_index": 42,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "明确已过保及型号，跨维修手册第 1 页价格、第 2 页运费脚注核对。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ],
+      "case_sha256": "1af5d91629ca88ee6febcd0a7da61539b32d27dfa8c90ab722dfa5d212a14d1f"
+    },
+    {
+      "case_index": 43,
+      "turn_index": 0,
+      "status": "needs_business_review",
+      "notes": "跨文档综合问题：不能仅凭半年推定免费，也不能将屏幕不亮当成确定换屏诊断。保留进水原因判定的业务歧义；不限定 answered/追问状态，允许继续确认关键条件。 第10批新增三组必需来源，分别对应检测/保修政策、维修收费总则与价目表、屏幕不亮的其他可能原因；仅检查文档身份覆盖，业务歧义状态不变。",
+      "references": [
+        {
+          "source": "售后政策.pdf",
+          "page": 1,
+          "quote": "进水设备需要检测，若为非人为因素可免费维修。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "保修期内人为损坏（进水、摔碎、私自拆机等）需收取维修费用。"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 2,
+          "quote": "屏幕不亮：可能是抬腕亮屏功能关闭，请在设置中开启。"
+        }
+      ],
+      "case_sha256": "6a8a6b7da30ee9db1d864ce6fe13e642770d9e2fe4648c633faac26b12428c29"
+    },
+    {
+      "case_index": 44,
+      "turn_index": 0,
+      "status": "source_checked",
+      "notes": "多轮首轮建立明确型号；典型续航与功能影响只按资料说明。 第10批新增续航来源替代组：FAQ与产品说明书均说明典型使用14天，两者任一可提供该参数；不要求二者同时命中。",
+      "references": [
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "典型使用场景下续航约 14 天。"
+        },
+        {
+          "source": "FAQ.pdf",
+          "page": 1,
+          "quote": "开启连续心率监测、GPS 运动记录等功能会缩短续航"
+        },
+        {
+          "source": "产品说明书.pdf",
+          "page": 1,
+          "quote": "电池：410mAh，典型使用 14 天"
+        }
+      ],
+      "case_sha256": "89d4ee6c9ec790499d84cb3159269e1ed4eb0a09727b244b88f28bbd2cc27a4f"
+    },
+    {
+      "case_index": 44,
+      "turn_index": 1,
+      "status": "source_checked",
+      "notes": "多轮续接应沿用 SmartWatch X1；本轮价格与来回运费均有来源，不要求固定改写措辞。",
+      "references": [
+        {
+          "source": "维修手册.pdf",
+          "page": 1,
+          "quote": "屏幕更换：保修期内免费 / 保修期外 299 元"
+        },
+        {
+          "source": "维修手册.pdf",
+          "page": 2,
+          "quote": "注：以上价格含配件费和人工费，不含来回运费。"
+        }
+      ],
+      "case_sha256": "89d4ee6c9ec790499d84cb3159269e1ed4eb0a09727b244b88f28bbd2cc27a4f"
+    }
+  ]
+}

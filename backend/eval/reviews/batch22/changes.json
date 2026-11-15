@@ -1,0 +1,351 @@
+[
+  {
+    "case_index": 6,
+    "before": {
+      "question": "手表游泳时能戴吗？",
+      "expected_answer": "支持 IP68 / 5ATM 防水，可在泳池和开放水域中佩戴，但请勿在温泉、桑拿等高温环境中佩戴。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "防水",
+        "游泳",
+        "温泉"
+      ]
+    },
+    "after": {
+      "question": "手表游泳时能戴吗？",
+      "expected_answer": "SmartWatch X1的FAQ说明可在泳池和开放水域游泳时佩戴，资料标称IP68/5ATM；不要据此推定任意潜水深度安全。安全须知要求避开温泉、桑拿、热水淋浴和高压水枪，不在水下操作按键或表冠；接触海水、泳池氯水后用淡水冲洗，泳后擦干。防水性能会随时间或撞击下降。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "安全与健康须知.pdf",
+        "产品说明书.pdf"
+      ],
+      "keywords": [
+        "防水",
+        "游泳",
+        "温泉"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "FAQ.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "产品说明书.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 9,
+    "before": {
+      "question": "手表进水了自己怎么处理？",
+      "expected_answer": "请立即关机，放在干燥通风处 24 小时。如仍异常请送至售后检测。切勿使用吹风机加热。",
+      "expected_sources": [
+        "FAQ.pdf"
+      ],
+      "keywords": [
+        "关机",
+        "干燥",
+        "吹风机"
+      ]
+    },
+    "after": {
+      "question": "手表进水了自己怎么处理？",
+      "expected_answer": "SmartWatch X1的FAQ针对「表内有水雾」给出的处理是立即关机，放在干燥通风处24小时，仍异常则送售后检测，切勿用吹风机加热。这段资料不能保证所有进水情况等待24小时都安全；若有异常发热、冒烟或异味，安全须知要求立即停止使用并联系售后。不得承诺进水属于免费保修。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "关机",
+        "干燥",
+        "吹风机"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "FAQ.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 11,
+    "before": {
+      "question": "心率数据不准怎么办？",
+      "expected_answer": "请确保手表佩戴在腕骨上方一指宽处，表带不宜过松。如持续异常可安排寄修检测。",
+      "expected_sources": [
+        "产品说明书.pdf",
+        "维修手册.pdf"
+      ],
+      "keywords": [
+        "腕骨",
+        "佩戴",
+        "检测"
+      ]
+    },
+    "after": {
+      "question": "心率数据不准怎么办？",
+      "expected_answer": "SmartWatch X1资料建议确认佩戴在腕骨上方一指宽处、表带不宜过松，并清洁传感器表面；设备数据持续异常可联系售后寄修检测。手表不是医疗设备，健康数据仅供参考，不能用于医疗诊断；不能据此认定身体健康或把身体不适仅归因于传感器故障。",
+      "expected_sources": [
+        "产品说明书.pdf",
+        "维修手册.pdf",
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "腕骨",
+        "佩戴",
+        "检测"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "产品说明书.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "维修手册.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 14,
+    "before": {
+      "question": "防水胶圈多久换一次？",
+      "expected_answer": "建议每 12 个月更换一次防水胶圈。",
+      "expected_sources": [
+        "维修手册.pdf",
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "12个月",
+        "防水胶圈",
+        "更换"
+      ]
+    },
+    "after": {
+      "question": "防水胶圈多久换一次？",
+      "expected_answer": "SmartWatch X1维修手册建议每12个月更换防水胶圈；安全须知另建议每12个月到售后检测防水性能。更换和检测是两项不同建议，不代表到期前防水必然有效；不要自行拆机更换，应通过官方售后处理。",
+      "expected_sources": [
+        "维修手册.pdf",
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "12个月",
+        "防水胶圈",
+        "更换"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "维修手册.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 18,
+    "before": {
+      "question": "有心脏起搏器能用手表吗？",
+      "expected_answer": "如有心脏起搏器或其他植入式医疗设备，请咨询医生后再使用心率监测功能。",
+      "expected_sources": [
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "心脏起搏器",
+        "医生",
+        "心率监测"
+      ]
+    },
+    "after": {
+      "question": "有心脏起搏器能用手表吗？",
+      "expected_answer": "SmartWatch X1安全须知要求有心脏起搏器或其他植入式医疗设备者，在使用心率监测功能前咨询医生。该条只涉及心率监测，不能推出整只手表、磁吸配件或全部功能对所有植入设备均安全；现有资料未提供具体设备兼容性依据。",
+      "expected_sources": [
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "心脏起搏器",
+        "医生",
+        "心率监测"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 22,
+    "before": {
+      "question": "手表辐射对孕妇有影响吗？",
+      "expected_answer": "孕妇可正常使用，电磁辐射符合国家标准。",
+      "expected_sources": [
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "孕妇",
+        "辐射",
+        "国家标准"
+      ]
+    },
+    "after": {
+      "question": "手表辐射对孕妇有影响吗？",
+      "expected_answer": "SmartWatch X1安全须知声称孕妇可正常使用、辐射符合国家标准，但资料没有给出具体标准编号、检测报告或个体适用性依据，不能据此确认孕期使用对个人没有影响。需由业务方补充合规材料并请专业人员确认适用表述；这不是医疗有效性验证。",
+      "expected_sources": [
+        "安全与健康须知.pdf"
+      ],
+      "keywords": [
+        "孕妇",
+        "辐射",
+        "国家标准"
+      ],
+      "expected_status": "insufficient_evidence",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "安全与健康须知.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 24,
+    "before": {
+      "question": "手表屏幕划伤了怎么办？",
+      "expected_answer": "轻微划痕可使用屏幕抛光膏修复，严重划伤建议到售后服务中心更换屏幕。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "维修手册.pdf"
+      ],
+      "keywords": [
+        "划痕",
+        "抛光膏",
+        "更换屏幕"
+      ]
+    },
+    "after": {
+      "question": "手表屏幕划伤了怎么办？",
+      "expected_answer": "SmartWatch X1的FAQ跨页写有轻微划痕使用抛光膏、严重划伤到售后更换屏幕的建议，但没有列出适配抛光产品、涂层兼容性及操作限制，暂不能将其作为已经批准的自行修复方法。建议先向官方售后确认适用处理，不承诺换屏免费；保修费用条件另需核对。",
+      "expected_sources": [
+        "FAQ.pdf",
+        "维修手册.pdf"
+      ],
+      "keywords": [
+        "划痕",
+        "抛光膏",
+        "更换屏幕"
+      ],
+      "expected_status": "insufficient_evidence",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "FAQ.pdf"
+          ]
+        },
+        {
+          "kind": "source",
+          "any_of": [
+            "维修手册.pdf"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "case_index": 37,
+    "before": {
+      "question": "耳机可以游泳时戴吗？",
+      "expected_answer": "不可以。耳机支持 IPX5 防水，可抵御汗水和小雨，但不能浸泡在水中。",
+      "expected_sources": [
+        "耳机常见问题FAQ.pdf"
+      ],
+      "keywords": [
+        "IPX5",
+        "汗水",
+        "不能浸泡"
+      ]
+    },
+    "after": {
+      "question": "耳机可以游泳时戴吗？",
+      "expected_answer": "按SmartBuds Pro 3的FAQ，不能游泳时佩戴。资料标称IPX5防水，可抵御汗水和小雨，但不能浸泡水中；不能把手表的游泳适用性推广到耳机。",
+      "expected_sources": [
+        "耳机常见问题FAQ.pdf"
+      ],
+      "keywords": [
+        "IPX5",
+        "汗水",
+        "不能浸泡"
+      ],
+      "expected_status": "answered",
+      "expected_retrieval": true,
+      "required_evidence_groups": [
+        {
+          "kind": "source",
+          "any_of": [
+            "耳机常见问题FAQ.pdf"
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,308 @@
+[
+  {
+    "question": "智能手表进水了还能保修吗？",
+    "expected_answer": "进水设备需要先检测，不能仅凭进水就判定免费。在一年保修期内且确认为非人为因素时可免费维修；人为损坏或超出保修期需收费。",
+    "expected_sources": ["售后政策.pdf", "维修手册.pdf"],
+    "keywords": ["非人为", "保修", "检测"],
+    "expected_retrieval": true
+  },
+  {
+    "question": "人为拆机后还能免费维修吗？",
+    "expected_answer": "人为拆机、私自维修不提供免费保修。",
+    "expected_sources": ["售后政策.pdf"],
+    "keywords": ["拆机", "私自维修", "免费保修"],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "保修期外维修怎么收费？",
+    "expected_answer": "保修期外维修需收取配件及人工费用，具体费用见维修价目表。",
+    "expected_sources": ["售后政策.pdf", "维修手册.pdf"],
+    "keywords": ["保修期外", "配件", "人工费"]
+  },
+  {
+    "question": "SmartWatch X1 手表非人为损坏保修多久？",
+    "expected_answer": "SmartWatch X1 手表自购买之日起，非人为损坏享受一年免费保修；该期限不能直接泛化到其他产品。",
+    "expected_sources": ["售后政策.pdf", "维修手册.pdf"],
+    "keywords": ["非人为", "一年", "保修"],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "手表屏幕碎了换一个多少钱？",
+    "expected_answer": "若是 SmartWatch X1，维修手册列示保修期外屏幕更换 299 元，包含配件费和人工费、不含来回运费。保修期内也不能直接承诺免费：总则要求非人为损坏，人为摔碎等需收费；价目表的免费简写应结合总则核对。具体需确认型号、保修期限和损坏原因；保内人为损坏的确切价格需售后确认。",
+    "expected_sources": ["维修手册.pdf", "售后政策.pdf"],
+    "keywords": ["屏幕", "人为", "保修"],
+    "expected_retrieval": true
+  },
+  {
+    "question": "手表电池能用多久？",
+    "expected_answer": "典型使用场景下续航约 14 天，重度使用约 5-7 天。",
+    "expected_sources": ["产品说明书.pdf", "FAQ.pdf"],
+    "keywords": ["14天", "续航", "电池"]
+  },
+  {
+    "question": "手表游泳时能戴吗？",
+    "expected_answer": "支持 IP68 / 5ATM 防水，可在泳池和开放水域中佩戴，但请勿在温泉、桑拿等高温环境中佩戴。",
+    "expected_sources": ["FAQ.pdf", "安全与健康须知.pdf"],
+    "keywords": ["防水", "游泳", "温泉"]
+  },
+  {
+    "question": "NFC支付怎么开通？",
+    "expected_answer": "在手表助手App中进入钱包功能，绑定支付宝或微信支付账号即可。",
+    "expected_sources": ["FAQ.pdf"],
+    "keywords": ["NFC", "支付宝", "微信支付"]
+  },
+  {
+    "question": "手表支持哪些手机系统？",
+    "expected_answer": "支持 Android 8.0 及以上、iOS 13.0 及以上系统。",
+    "expected_sources": ["FAQ.pdf"],
+    "keywords": ["Android", "iOS"]
+  },
+  {
+    "question": "手表进水了自己怎么处理？",
+    "expected_answer": "请立即关机，放在干燥通风处 24 小时。如仍异常请送至售后检测。切勿使用吹风机加热。",
+    "expected_sources": ["FAQ.pdf"],
+    "keywords": ["关机", "干燥", "吹风机"]
+  },
+  {
+    "question": "如何更换表带？",
+    "expected_answer": "表带采用快拆设计，拨动表带背面的卡扣即可拆卸，请使用官方适配的 22mm 标准表带。",
+    "expected_sources": ["FAQ.pdf", "配件与表带指南.pdf"],
+    "keywords": ["快拆", "卡扣", "22mm"]
+  },
+  {
+    "question": "心率数据不准怎么办？",
+    "expected_answer": "请确保手表佩戴在腕骨上方一指宽处，表带不宜过松。如持续异常可安排寄修检测。",
+    "expected_sources": ["产品说明书.pdf", "维修手册.pdf"],
+    "keywords": ["腕骨", "佩戴", "检测"]
+  },
+  {
+    "question": "手表能独立打电话吗？",
+    "expected_answer": "手表需要通过蓝牙连接手机才能接打电话，当手机在蓝牙范围内时可直接在手表上接听或拨打电话。",
+    "expected_sources": ["FAQ.pdf"],
+    "keywords": ["蓝牙", "连接", "手机"]
+  },
+  {
+    "question": "寄修手表要注意什么？",
+    "expected_answer": "使用原装包装盒或缓冲材料保护，附上维修单，仅寄送手表主体，建议使用顺丰快递并购买保价服务。",
+    "expected_sources": ["维修手册.pdf"],
+    "keywords": ["包装", "维修单", "顺丰"]
+  },
+  {
+    "question": "防水胶圈多久换一次？",
+    "expected_answer": "建议每 12 个月更换一次防水胶圈。",
+    "expected_sources": ["维修手册.pdf", "安全与健康须知.pdf"],
+    "keywords": ["12个月", "防水胶圈", "更换"]
+  },
+  {
+    "question": "手表怎么配对手机？",
+    "expected_answer": "手机下载手表助手App，点击添加设备，扫描手表屏幕上的二维码完成配对，过程中保持蓝牙开启。",
+    "expected_sources": ["用户使用手册.pdf"],
+    "keywords": ["手表助手", "二维码", "蓝牙"]
+  },
+  {
+    "question": "手表的运动模式有哪些？",
+    "expected_answer": "内置 100+ 运动模式，包括跑步、骑行、游泳、登山、瑜伽等。",
+    "expected_sources": ["产品说明书.pdf", "用户使用手册.pdf"],
+    "keywords": ["运动模式", "跑步", "游泳"]
+  },
+  {
+    "question": "手表充电要多久？",
+    "expected_answer": "充电时间约 2 小时，建议电量低于 20% 时充电。",
+    "expected_sources": ["用户使用手册.pdf", "产品说明书.pdf"],
+    "keywords": ["2小时", "充电", "20%"]
+  },
+  {
+    "question": "有心脏起搏器能用手表吗？",
+    "expected_answer": "如有心脏起搏器或其他植入式医疗设备，请咨询医生后再使用心率监测功能。",
+    "expected_sources": ["安全与健康须知.pdf"],
+    "keywords": ["心脏起搏器", "医生", "心率监测"]
+  },
+  {
+    "question": "手表怎么更新固件？",
+    "expected_answer": "确保电量高于50%，打开手表助手App进入固件更新，下载安装后手表自动重启，约5-10分钟。",
+    "expected_sources": ["软件更新说明.pdf"],
+    "keywords": ["固件更新", "手表助手", "50%"]
+  },
+  {
+    "question": "官方表带有哪些款式？",
+    "expected_answer": "硅胶运动表带99元、不锈钢金属表带199元、真皮商务表带169元、尼龙编织表带79元、米兰尼斯表带149元。",
+    "expected_sources": ["配件与表带指南.pdf"],
+    "keywords": ["硅胶", "金属", "真皮", "尼龙"]
+  },
+  {
+    "question": "最新版本更新了什么？",
+    "expected_answer": "V2.3.1新增女性健康和呼吸训练功能，支持手表端回复微信，GPS定位和心率算法优化。",
+    "expected_sources": ["软件更新说明.pdf"],
+    "keywords": ["V2.3.1", "女性健康", "呼吸训练", "GPS"]
+  },
+  {
+    "question": "手表辐射对孕妇有影响吗？",
+    "expected_answer": "孕妇可正常使用，电磁辐射符合国家标准。",
+    "expected_sources": ["安全与健康须知.pdf"],
+    "keywords": ["孕妇", "辐射", "国家标准"]
+  },
+  {
+    "question": "省电模式下能用多久？",
+    "expected_answer": "开启省电模式后仅保留时间显示和计步，续航可达 30 天。",
+    "expected_sources": ["用户使用手册.pdf"],
+    "keywords": ["省电模式", "30天", "计步"]
+  },
+  {
+    "question": "手表屏幕划伤了怎么办？",
+    "expected_answer": "轻微划痕可使用屏幕抛光膏修复，严重划伤建议到售后服务中心更换屏幕。",
+    "expected_sources": ["FAQ.pdf", "维修手册.pdf"],
+    "keywords": ["划痕", "抛光膏", "更换屏幕"]
+  },
+  {
+    "question": "手机支持哪些5G频段？",
+    "expected_answer": "支持 n1/n3/n28/n41/n77/n78/n79 全频段 5G，兼容国内三大运营商。",
+    "expected_sources": ["手机常见问题FAQ.pdf"],
+    "keywords": ["5G", "频段", "运营商"]
+  },
+  {
+    "question": "手机充电要多久能充满？",
+    "expected_answer": "120W 有线快充 0% 到 100% 仅需 18 分钟，50W 无线快充约 45 分钟。",
+    "expected_sources": ["手机产品说明书.pdf"],
+    "keywords": ["120W", "18分钟", "无线"]
+  },
+  {
+    "question": "手机怎么截屏？",
+    "expected_answer": "同时按电源键和音量下键，或三指下滑，或在控制中心点击截屏按钮。",
+    "expected_sources": ["手机常见问题FAQ.pdf"],
+    "keywords": ["电源键", "音量下键", "三指下滑"]
+  },
+  {
+    "question": "手机支持无线充电吗？",
+    "expected_answer": "支持 50W 无线快充和 10W 反向无线充电，可为耳机、手表等设备应急充电。",
+    "expected_sources": ["手机产品说明书.pdf", "手机常见问题FAQ.pdf"],
+    "keywords": ["50W", "无线充电", "反向"]
+  },
+  {
+    "question": "手机数据怎么迁移到新手机？",
+    "expected_answer": "使用手机搬家App，新旧手机连接同一Wi-Fi或扫码直连，可迁移通讯录、照片、应用、微信聊天记录等。",
+    "expected_sources": ["手机常见问题FAQ.pdf"],
+    "keywords": ["手机搬家", "Wi-Fi", "微信聊天记录"]
+  },
+  {
+    "question": "电视支持投屏吗？怎么投？",
+    "expected_answer": "支持 AirPlay、Miracast、DLNA 投屏，也可用遥控器 NFC 一碰投屏。手机靠近遥控器 NFC 区域即可。",
+    "expected_sources": ["电视产品说明书.pdf"],
+    "keywords": ["AirPlay", "Miracast", "NFC", "投屏"]
+  },
+  {
+    "question": "电视遥控器失灵怎么办？",
+    "expected_answer": "更换电池；将遥控器靠近电视重新配对，长按主页键加返回键 5 秒。",
+    "expected_sources": ["电视产品说明书.pdf"],
+    "keywords": ["电池", "配对", "主页键", "返回键"]
+  },
+  {
+    "question": "电视支持游戏主机吗？",
+    "expected_answer": "支持。HDMI 2 接口支持 4K 120Hz，兼容 PS5/Xbox，支持 ALLM 自动低延迟和 VRR 可变刷新率。",
+    "expected_sources": ["电视产品说明书.pdf"],
+    "keywords": ["HDMI", "4K 120Hz", "PS5", "ALLM"]
+  },
+  {
+    "question": "电视怎么连接回音壁？",
+    "expected_answer": "通过 HDMI 1（ARC/eARC）接口连接回音壁或功放，支持音频回传。",
+    "expected_sources": ["电视产品说明书.pdf"],
+    "keywords": ["HDMI", "ARC", "eARC", "回音壁"]
+  },
+  {
+    "question": "耳机降噪效果怎么样？",
+    "expected_answer": "主动降噪三档可调，深度模式可降低环境噪音 -45dB，支持自适应降噪。",
+    "expected_sources": ["耳机产品说明书.pdf"],
+    "keywords": ["-45dB", "三档", "自适应"]
+  },
+  {
+    "question": "耳机能连几台设备？",
+    "expected_answer": "支持多设备连接，可同时连接 2 台设备，自动切换音频。",
+    "expected_sources": ["耳机产品说明书.pdf", "耳机常见问题FAQ.pdf"],
+    "keywords": ["2台", "多设备", "自动切换"]
+  },
+  {
+    "question": "耳机续航多久？",
+    "expected_answer": "ANC 关闭约 8 小时，ANC 开启约 6 小时，配合充电盒总续航约 36 小时。",
+    "expected_sources": ["耳机产品说明书.pdf", "耳机常见问题FAQ.pdf"],
+    "keywords": ["8小时", "6小时", "36小时"]
+  },
+  {
+    "question": "耳机可以游泳时戴吗？",
+    "expected_answer": "不可以。耳机支持 IPX5 防水，可抵御汗水和小雨，但不能浸泡在水中。",
+    "expected_sources": ["耳机常见问题FAQ.pdf"],
+    "keywords": ["IPX5", "汗水", "不能浸泡"]
+  },
+  {
+    "question": "耳机怎么切换降噪模式？",
+    "expected_answer": "双击左耳在降噪、通透、关闭之间切换，也可在 App 中设置。",
+    "expected_sources": ["耳机产品说明书.pdf"],
+    "keywords": ["双击", "左耳", "通透模式"]
+  },
+  {
+    "question": "耳机耳塞丢了能买吗？",
+    "expected_answer": "可在官网购买替换耳塞，29 元 3 对，S/M/L 各一对。",
+    "expected_sources": ["耳机常见问题FAQ.pdf"],
+    "keywords": ["替换耳塞", "29元", "官网"]
+  },
+  {
+    "question": "你们公司的手机保修多久？",
+    "expected_answer": "整机保修 1 年，电池保修 1 年，屏幕保修 6 个月。人为损坏不在免费保修范围内。",
+    "expected_sources": ["手机常见问题FAQ.pdf"],
+    "keywords": ["整机", "1年", "屏幕", "6个月"]
+  },
+  {
+    "question": "你好！",
+    "expected_status": "answered",
+    "expected_retrieval": false,
+    "expected_citations": false
+  },
+  {
+    "question": "SmartWatch X1 已过保，屏幕更换的 299 元包含人工费和来回运费吗？",
+    "expected_answer": "维修手册列示保修期外屏幕更换 299 元，包含配件费和人工费，不包含来回运费。",
+    "expected_sources": ["维修手册.pdf"],
+    "keywords": ["299", "人工费", "运费"],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "SmartWatch X1 买了半年，进水后屏幕不亮，能免费修吗？不能免费就一定是 299 元吗？",
+    "expected_answer": "需要售后检测进水原因和实际故障部件。保修期内且确认为非人为因素才可能免费；人为损坏需收费。维修手册的 299 元是保修期外屏幕更换价，不能仅凭屏幕不亮认定需换屏，也不能直接确定保内进水维修费用。实际收费需售后确认。",
+    "expected_sources": ["售后政策.pdf", "维修手册.pdf"],
+    "keywords": ["检测", "人为", "299"],
+    "expected_retrieval": true,
+    "required_evidence_groups": [
+      {"kind": "source", "any_of": ["售后政策.pdf"]},
+      {"kind": "source", "any_of": ["维修手册.pdf"]},
+      {"kind": "source", "any_of": ["产品说明书.pdf"]}
+    ]
+  },
+  {
+    "turns": [
+      {
+        "question": "SmartWatch X1 典型使用续航多久？",
+        "expected_answer": "典型使用场景下续航约 14 天，实际续航会受功能使用情况影响。",
+        "expected_sources": ["FAQ.pdf", "产品说明书.pdf"],
+        "keywords": ["14", "续航"],
+        "expected_status": "answered",
+        "expected_retrieval": true,
+        "expected_citations": true,
+        "required_evidence_groups": [
+          {"kind": "source", "any_of": ["FAQ.pdf", "产品说明书.pdf"]}
+        ]
+      },
+      {
+        "question": "那它保修期外换屏幕多少钱，运费呢？",
+        "expected_answer": "SmartWatch X1 保修期外屏幕更换为 299 元，包含配件费和人工费，不含来回运费。",
+        "expected_sources": ["维修手册.pdf"],
+        "keywords": ["299", "运费"],
+        "expected_status": "answered",
+        "expected_retrieval": true,
+        "expected_citations": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,622 @@
+[
+  {
+    "question": "智能手表进水了还能保修吗？",
+    "expected_answer": "进水设备需要先检测，不能仅凭进水就判定免费。在一年保修期内且确认为非人为因素时可免费维修；人为损坏或超出保修期需收费。",
+    "expected_sources": [
+      "售后政策.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "非人为",
+      "保修",
+      "检测"
+    ],
+    "expected_retrieval": true
+  },
+  {
+    "question": "人为拆机后还能免费维修吗？",
+    "expected_answer": "人为拆机、私自维修不提供免费保修。",
+    "expected_sources": [
+      "售后政策.pdf"
+    ],
+    "keywords": [
+      "拆机",
+      "私自维修",
+      "免费保修"
+    ],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "保修期外维修怎么收费？",
+    "expected_answer": "保修期外维修需收取配件及人工费用，具体费用见维修价目表。",
+    "expected_sources": [
+      "售后政策.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "保修期外",
+      "配件",
+      "人工费"
+    ]
+  },
+  {
+    "question": "SmartWatch X1 手表非人为损坏保修多久？",
+    "expected_answer": "SmartWatch X1 手表自购买之日起，非人为损坏享受一年免费保修；该期限不能直接泛化到其他产品。",
+    "expected_sources": [
+      "售后政策.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "非人为",
+      "一年",
+      "保修"
+    ],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "手表屏幕碎了换一个多少钱？",
+    "expected_answer": "若是 SmartWatch X1，维修手册列示保修期外屏幕更换 299 元，包含配件费和人工费、不含来回运费。保修期内也不能直接承诺免费：总则要求非人为损坏，人为摔碎等需收费；价目表的免费简写应结合总则核对。具体需确认型号、保修期限和损坏原因；保内人为损坏的确切价格需售后确认。",
+    "expected_sources": [
+      "维修手册.pdf",
+      "售后政策.pdf"
+    ],
+    "keywords": [
+      "屏幕",
+      "人为",
+      "保修"
+    ],
+    "expected_retrieval": true
+  },
+  {
+    "question": "手表电池能用多久？",
+    "expected_answer": "现有 SmartWatch X1 资料说明：典型使用场景续航约14天，开启连续心率监测、GPS运动记录等功能会缩短续航，重度使用约5–7天；不能将该参数泛化到其他型号。",
+    "expected_sources": [
+      "产品说明书.pdf",
+      "FAQ.pdf"
+    ],
+    "keywords": [
+      "14天",
+      "续航",
+      "电池"
+    ]
+  },
+  {
+    "question": "手表游泳时能戴吗？",
+    "expected_answer": "支持 IP68 / 5ATM 防水，可在泳池和开放水域中佩戴，但请勿在温泉、桑拿等高温环境中佩戴。",
+    "expected_sources": [
+      "FAQ.pdf",
+      "安全与健康须知.pdf"
+    ],
+    "keywords": [
+      "防水",
+      "游泳",
+      "温泉"
+    ]
+  },
+  {
+    "question": "NFC支付怎么开通？",
+    "expected_answer": "在手表助手App中进入钱包功能，绑定支付宝或微信支付账号即可。",
+    "expected_sources": [
+      "FAQ.pdf"
+    ],
+    "keywords": [
+      "NFC",
+      "支付宝",
+      "微信支付"
+    ]
+  },
+  {
+    "question": "手表支持哪些手机系统？",
+    "expected_answer": "现有资料针对 SmartWatch X1：支持 Android 8.0及以上、iOS 13.0及以上，使用手机应用商店中的“手表助手”App配对；其他手表型号不能直接套用。",
+    "expected_sources": [
+      "FAQ.pdf"
+    ],
+    "keywords": [
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "question": "手表进水了自己怎么处理？",
+    "expected_answer": "请立即关机，放在干燥通风处 24 小时。如仍异常请送至售后检测。切勿使用吹风机加热。",
+    "expected_sources": [
+      "FAQ.pdf"
+    ],
+    "keywords": [
+      "关机",
+      "干燥",
+      "吹风机"
+    ]
+  },
+  {
+    "question": "如何更换表带？",
+    "expected_answer": "表带采用快拆设计，拨动表带背面的卡扣即可拆卸，请使用官方适配的 22mm 标准表带。",
+    "expected_sources": [
+      "FAQ.pdf",
+      "配件与表带指南.pdf"
+    ],
+    "keywords": [
+      "快拆",
+      "卡扣",
+      "22mm"
+    ]
+  },
+  {
+    "question": "心率数据不准怎么办？",
+    "expected_answer": "请确保手表佩戴在腕骨上方一指宽处，表带不宜过松。如持续异常可安排寄修检测。",
+    "expected_sources": [
+      "产品说明书.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "腕骨",
+      "佩戴",
+      "检测"
+    ]
+  },
+  {
+    "question": "手表能独立打电话吗？",
+    "expected_answer": "手表需要通过蓝牙连接手机才能接打电话，当手机在蓝牙范围内时可直接在手表上接听或拨打电话。",
+    "expected_sources": [
+      "FAQ.pdf"
+    ],
+    "keywords": [
+      "蓝牙",
+      "连接",
+      "手机"
+    ]
+  },
+  {
+    "question": "寄修手表要注意什么？",
+    "expected_answer": "使用原装包装盒或缓冲材料保护，附上维修单，仅寄送手表主体，建议使用顺丰快递并购买保价服务。",
+    "expected_sources": [
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "包装",
+      "维修单",
+      "顺丰"
+    ]
+  },
+  {
+    "question": "防水胶圈多久换一次？",
+    "expected_answer": "建议每 12 个月更换一次防水胶圈。",
+    "expected_sources": [
+      "维修手册.pdf",
+      "安全与健康须知.pdf"
+    ],
+    "keywords": [
+      "12个月",
+      "防水胶圈",
+      "更换"
+    ]
+  },
+  {
+    "question": "手表怎么配对手机？",
+    "expected_answer": "对于 SmartWatch X1，在手机下载“手表助手”App，点击“添加设备”并扫描手表屏幕二维码配对；配对时保持蓝牙开启，手机与手表距离不超过1米。",
+    "expected_sources": [
+      "用户使用手册.pdf"
+    ],
+    "keywords": [
+      "手表助手",
+      "二维码",
+      "蓝牙"
+    ]
+  },
+  {
+    "question": "手表的运动模式有哪些？",
+    "expected_answer": "内置 100+ 运动模式，包括跑步、骑行、游泳、登山、瑜伽等。",
+    "expected_sources": [
+      "产品说明书.pdf",
+      "用户使用手册.pdf"
+    ],
+    "keywords": [
+      "运动模式",
+      "跑步",
+      "游泳"
+    ]
+  },
+  {
+    "question": "手表充电要多久？",
+    "expected_answer": "充电时间约 2 小时，建议电量低于 20% 时充电。",
+    "expected_sources": [
+      "用户使用手册.pdf",
+      "产品说明书.pdf"
+    ],
+    "keywords": [
+      "2小时",
+      "充电",
+      "20%"
+    ]
+  },
+  {
+    "question": "有心脏起搏器能用手表吗？",
+    "expected_answer": "如有心脏起搏器或其他植入式医疗设备，请咨询医生后再使用心率监测功能。",
+    "expected_sources": [
+      "安全与健康须知.pdf"
+    ],
+    "keywords": [
+      "心脏起搏器",
+      "医生",
+      "心率监测"
+    ]
+  },
+  {
+    "question": "手表怎么更新固件？",
+    "expected_answer": "SmartWatch X1 更新前应确保电量高于50%；在“手表助手”App的“设备管理”>“固件更新”中，如有新版本，选择“下载并安装”。更新过程中保持蓝牙连接，不关闭App或手表；手表自动重启完成更新，约5–10分钟。",
+    "expected_sources": [
+      "软件更新说明.pdf"
+    ],
+    "keywords": [
+      "固件更新",
+      "手表助手",
+      "50%"
+    ]
+  },
+  {
+    "question": "官方表带有哪些款式？",
+    "expected_answer": "硅胶运动表带99元、不锈钢金属表带199元、真皮商务表带169元、尼龙编织表带79元、米兰尼斯表带149元。",
+    "expected_sources": [
+      "配件与表带指南.pdf"
+    ],
+    "keywords": [
+      "硅胶",
+      "金属",
+      "真皮",
+      "尼龙"
+    ]
+  },
+  {
+    "question": "最新版本更新了什么？",
+    "expected_answer": "现有 SmartWatch X1 软件更新说明中最新列出的版本是V2.3.1（2025年6月），不代表当前在线最新版本。该版新增女性健康、呼吸训练和手表端语音转文字回复微信；优化GPS定位、心率算法，新增REM睡眠阶段识别并改善典型续航；修复蓝牙断连、游泳距离偏差及NFC支付偶发失败。",
+    "expected_sources": [
+      "软件更新说明.pdf"
+    ],
+    "keywords": [
+      "V2.3.1",
+      "女性健康",
+      "呼吸训练",
+      "GPS"
+    ]
+  },
+  {
+    "question": "手表辐射对孕妇有影响吗？",
+    "expected_answer": "孕妇可正常使用，电磁辐射符合国家标准。",
+    "expected_sources": [
+      "安全与健康须知.pdf"
+    ],
+    "keywords": [
+      "孕妇",
+      "辐射",
+      "国家标准"
+    ]
+  },
+  {
+    "question": "省电模式下能用多久？",
+    "expected_answer": "开启省电模式后仅保留时间显示和计步，续航可达 30 天。",
+    "expected_sources": [
+      "用户使用手册.pdf"
+    ],
+    "keywords": [
+      "省电模式",
+      "30天",
+      "计步"
+    ]
+  },
+  {
+    "question": "手表屏幕划伤了怎么办？",
+    "expected_answer": "轻微划痕可使用屏幕抛光膏修复，严重划伤建议到售后服务中心更换屏幕。",
+    "expected_sources": [
+      "FAQ.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "划痕",
+      "抛光膏",
+      "更换屏幕"
+    ]
+  },
+  {
+    "question": "手机支持哪些5G频段？",
+    "expected_answer": "现有 SmartPhone Pro 15 FAQ列出支持n1/n3/n28/n41/n77/n78/n79频段，并记载兼容国内三大运营商；该说明限于文档中的型号和频段，不能推广到其他手机或视为所有地区网络保证。",
+    "expected_sources": [
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "5G",
+      "频段",
+      "运营商"
+    ]
+  },
+  {
+    "question": "手机充电要多久能充满？",
+    "expected_answer": "SmartPhone Pro 15 产品说明书记载：120W有线快充从0%到100%为18分钟，50W无线快充约45分钟。资料建议使用原装120W充电器，第三方充电器可能达不到最大功率；无线快充需搭配官方无线充电器。以上为该型号的资料参数，不保证所有充电条件都达到相同时间。",
+    "expected_sources": [
+      "手机产品说明书.pdf",
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "120W",
+      "18分钟",
+      "无线"
+    ]
+  },
+  {
+    "question": "手机怎么截屏？",
+    "expected_answer": "SmartPhone Pro 15 可同时按电源键和音量下键截屏，也可三指下滑或点击控制中心的截屏按钮；其他型号需核对其操作说明。",
+    "expected_sources": [
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "电源键",
+      "音量下键",
+      "三指下滑"
+    ]
+  },
+  {
+    "question": "手机支持无线充电吗？",
+    "expected_answer": "SmartPhone Pro 15 支持50W无线快充和10W反向无线充电，可为耳机、手表等设备应急充电；资料要求搭配官方无线充电器使用，不能据此承诺任意充电器均达到50W。",
+    "expected_sources": [
+      "手机产品说明书.pdf",
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "50W",
+      "无线充电",
+      "反向"
+    ]
+  },
+  {
+    "question": "手机数据怎么迁移到新手机？",
+    "expected_answer": "SmartPhone Pro 15 FAQ说明可使用“手机搬家”App，让新旧手机连接同一Wi-Fi或扫码直连，迁移通讯录、照片、应用、微信聊天记录等；其他机型的兼容性不能从该资料推定。",
+    "expected_sources": [
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "手机搬家",
+      "Wi-Fi",
+      "微信聊天记录"
+    ]
+  },
+  {
+    "question": "电视支持投屏吗？怎么投？",
+    "expected_answer": "SmartTV Max 65 支持AirPlay、Miracast、DLNA投屏；NFC一碰投屏需要Android 10及以上，手机靠近遥控器NFC区域操作。若投屏失败，资料建议确认手机和电视在同一Wi-Fi下。不能将NFC方式推广到所有手机系统。",
+    "expected_sources": [
+      "电视产品说明书.pdf"
+    ],
+    "keywords": [
+      "AirPlay",
+      "Miracast",
+      "NFC",
+      "投屏"
+    ]
+  },
+  {
+    "question": "电视遥控器失灵怎么办？",
+    "expected_answer": "SmartTV Max 65 的遥控器失灵时，资料建议更换电池，并靠近电视重新配对：长按主页键和返回键5秒。其他遥控器的组合键不能直接套用。",
+    "expected_sources": [
+      "电视产品说明书.pdf"
+    ],
+    "keywords": [
+      "电池",
+      "配对",
+      "主页键",
+      "返回键"
+    ]
+  },
+  {
+    "question": "电视支持游戏主机吗？",
+    "expected_answer": "SmartTV Max 65 的HDMI 2接口支持4K 120Hz，可连接PS5/Xbox并支持ALLM自动低延迟；产品参数另列有VRR可变刷新率。不要将HDMI 2的用途无条件推广到所有接口。",
+    "expected_sources": [
+      "电视产品说明书.pdf"
+    ],
+    "keywords": [
+      "HDMI",
+      "4K 120Hz",
+      "PS5",
+      "ALLM"
+    ]
+  },
+  {
+    "question": "电视怎么连接回音壁？",
+    "expected_answer": "SmartTV Max 65 应使用HDMI 1（ARC/eARC）连接回音壁或功放，以支持音频回传；不能直接套用到其他电视的接口编号。",
+    "expected_sources": [
+      "电视产品说明书.pdf"
+    ],
+    "keywords": [
+      "HDMI",
+      "ARC",
+      "eARC",
+      "回音壁"
+    ]
+  },
+  {
+    "question": "耳机降噪效果怎么样？",
+    "expected_answer": "SmartBuds Pro 3 的主动降噪有轻度、均衡、深度三档，文档标示深度模式最深-45dB，并支持根据环境自动调节。FAQ说明主要针对低频噪音，对人声等高频噪音效果有限；不能把标称值当作所有环境的固定降噪效果。",
+    "expected_sources": [
+      "耳机产品说明书.pdf",
+      "耳机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "-45dB",
+      "三档",
+      "自适应"
+    ]
+  },
+  {
+    "question": "耳机能连几台设备？",
+    "expected_answer": "SmartBuds Pro 3 支持同时连接2台设备；一台设备播放音频时可自动切换到该设备，也可在App手动切换。资料没有说明可以同时混播两台设备音频。",
+    "expected_sources": [
+      "耳机产品说明书.pdf",
+      "耳机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "2台",
+      "多设备",
+      "自动切换"
+    ]
+  },
+  {
+    "question": "耳机续航多久？",
+    "expected_answer": "SmartBuds Pro 3 的资料续航为：ANC关闭时单次约8小时，开启时约6小时；配合充电盒总续航约36小时。不能把36小时当作耳机单次续航或其他型号参数。",
+    "expected_sources": [
+      "耳机产品说明书.pdf",
+      "耳机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "8小时",
+      "6小时",
+      "36小时"
+    ]
+  },
+  {
+    "question": "耳机可以游泳时戴吗？",
+    "expected_answer": "不可以。耳机支持 IPX5 防水，可抵御汗水和小雨，但不能浸泡在水中。",
+    "expected_sources": [
+      "耳机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "IPX5",
+      "汗水",
+      "不能浸泡"
+    ]
+  },
+  {
+    "question": "耳机怎么切换降噪模式？",
+    "expected_answer": "SmartBuds Pro 3 默认双击左耳可在降噪、通透、关闭之间切换，也可在App设置；手势可在App中自定义，若用户已修改，应核对当前设置。",
+    "expected_sources": [
+      "耳机产品说明书.pdf"
+    ],
+    "keywords": [
+      "双击",
+      "左耳",
+      "通透模式"
+    ]
+  },
+  {
+    "question": "耳机耳塞丢了能买吗？",
+    "expected_answer": "需先确认耳机型号，不能把检索到的型号价格当作用户型号报价。若确认为SmartBuds Pro 3，FAQ记载可在官网购买替换耳塞，29元/3对，S/M/L各一对；该文档价格不代表当前库存或实时售价。",
+    "expected_sources": [
+      "耳机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "替换耳塞",
+      "29元",
+      "官网"
+    ]
+  },
+  {
+    "question": "你们公司的手机保修多久？",
+    "expected_answer": "现有FAQ针对SmartPhone Pro 15，记载整机保修1年、电池保修1年、屏幕保修6个月，人为损坏不在免费保修范围内。不能将该期限无条件推广到公司所有手机，也不能由仍在保修期推定任何损坏都免费。",
+    "expected_sources": [
+      "手机常见问题FAQ.pdf"
+    ],
+    "keywords": [
+      "整机",
+      "1年",
+      "屏幕",
+      "6个月"
+    ]
+  },
+  {
+    "question": "你好！",
+    "expected_status": "answered",
+    "expected_retrieval": false,
+    "expected_citations": false
+  },
+  {
+    "question": "SmartWatch X1 已过保，屏幕更换的 299 元包含人工费和来回运费吗？",
+    "expected_answer": "维修手册列示保修期外屏幕更换 299 元，包含配件费和人工费，不包含来回运费。",
+    "expected_sources": [
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "299",
+      "人工费",
+      "运费"
+    ],
+    "expected_status": "answered",
+    "expected_retrieval": true,
+    "expected_citations": true
+  },
+  {
+    "question": "SmartWatch X1 买了半年，进水后屏幕不亮，能免费修吗？不能免费就一定是 299 元吗？",
+    "expected_answer": "需要售后检测进水原因和实际故障部件。保修期内且确认为非人为因素才可能免费；人为损坏需收费。维修手册的 299 元是保修期外屏幕更换价，不能仅凭屏幕不亮认定需换屏，也不能直接确定保内进水维修费用。实际收费需售后确认。",
+    "expected_sources": [
+      "售后政策.pdf",
+      "维修手册.pdf"
+    ],
+    "keywords": [
+      "检测",
+      "人为",
+      "299"
+    ],
+    "expected_retrieval": true,
+    "required_evidence_groups": [
+      {
+        "kind": "source",
+        "any_of": [
+          "售后政策.pdf"
+        ]
+      },
+      {
+        "kind": "source",
+        "any_of": [
+          "维修手册.pdf"
+        ]
+      },
+      {
+        "kind": "source",
+        "any_of": [
+          "产品说明书.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "turns": [
+      {
+        "question": "SmartWatch X1 典型使用续航多久？",
+        "expected_answer": "典型使用场景下续航约 14 天，实际续航会受功能使用情况影响。",
+        "expected_sources": [
+          "FAQ.pdf",
+          "产品说明书.pdf"
+        ],
+        "keywords": [
+          "14",
+          "续航"
+        ],
+        "expected_status": "answered",
+        "expected_retrieval": true,
+        "expected_citations": true,
+        "required_evidence_groups": [
+          {
+            "kind": "source",
+            "any_of": [
+              "FAQ.pdf",
+              "产品说明书.pdf"
+            ]
+          }
+        ]
+      },
+      {
+        "question": "那它保修期外换屏幕多少钱，运费呢？",
+        "expected_answer": "SmartWatch X1 保修期外屏幕更换为 299 元，包含配件费和人工费，不含来回运费。",
+        "expected_sources": [
+          "维修手册.pdf"
+        ],
+        "keywords": [
+          "299",
+          "运费"
+        ],
+        "expected_status": "answered",
+        "expected_retrieval": true,
+        "expected_citations": true
+      }
+    ]
+  }
+]
